@@ -146,7 +146,11 @@
 |                     [Markbase](https://markbase.co)                        | Search 14M+ USPTO trademarks with fuzzy search and autocomplete           |    No    |  Yes  |   Yes   |
 |                   [markerapi](http://www.markerapi.com/)                   | Trademark Search                                                          |    No    |  No   | Unknown |
 |          [Mydentify](https://mydentify.com/openapi.json)                   | Discover software by task through structured product directories and weekly leaderboards |    No    |  Yes  |   Yes   |
+| [Profit & Loss Statement Calculator](https://profitandlossstatementtemplate.com/openapi.json) | Deterministic P&L Gross Profit, EBITDA, EBIT, and Net Income calculator API | No | Yes | Yes |
 |              [SCALA Score](https://score.get-scala.com)                    | Search 250M+ company records across 50+ countries with revenue, employees, and credit scores |    No    |  Yes  | Unknown |
+| [SEO Audit Pricing Estimator](https://seoauditpricing.com/openapi.json) | Source-cited SEO technical audit cost range estimator API | No | Yes | Yes |
+| [SEO Package Price Calculator](https://seopackageprice.com/openapi.json) | Source-cited monthly and first-year SEO retainer package estimator API | No | Yes | Yes |
+| [Shot List Planner](https://shotlisttemplate.com/openapi.json) | Film production shot-list validator and runtime/setup-hours estimator API | No | Yes | Yes |
 |                  [Tomba Email finder](https://tomba.io/)                   | Email Finder for B2B sales and email marketing                            | `apiKey` |  Yes  |   Yes   |
 |                  [Trello](https://developers.trello.com/)                  | Boards, lists and cards to help you organize and prioritize your projects | `OAuth`  |  Yes  | Unknown |
 
