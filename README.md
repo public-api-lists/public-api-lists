@@ -1134,6 +1134,7 @@
 |                        [Transport for United States](http://www.nextbus.com/xmlFeedDocs/NextBusXMLFeed.pdf)                        | NextBus API                                                                                      |    No    |  No   | Unknown |
 |                                    [Transport for Washington, US](https://developer.wmata.com/)                                    | Washington Metro transport API                                                                   | `OAuth`  |  Yes  | Unknown |
 |                                          [VOLO](https://www.flyvolo.ai/for-agents)                                                 | Private aviation charter search, quotes, fleet, and empty legs                                   | `apiKey` |  Yes  |   Yes   |
+|                                        [Weeple Logistics](https://www.weeple.in/tools/api)                                         | Logistics calculators (CFT, CBM, volumetric weight, freight, customs duty) and Indian pincodes   |    No    |  Yes  |   Yes   |
 
 **[⬆ Back to Index](#index)**
 
