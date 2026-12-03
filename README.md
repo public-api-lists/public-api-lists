@@ -1059,6 +1059,7 @@
 |                       [RoboHash](https://robohash.org/)                       | Generate random robot/alien avatars                         |    No    |  Yes  | Unknown |
 |                  [Short Id](https://github.com/aguedo/idgen)                  | Generate unique short Ids                                   |    No    |  Yes  |   Yes   |
 |                  [Softwium](https://softwium.com/fake-api/)                   | Test data for testing and prototyping                       |    No    |  Yes  |   Yes   |
+| [TempMailo](https://tempmailo.co/api/) | Temporary receive-only email addresses with mail read as JSON, for sign-up and E2E tests | `apiKey` | Yes | No |
 |       [This Person Does not Exist](https://thispersondoesnotexist.com)        | Generates real-life faces of people who do not exist        |    No    |  Yes  | Unknown |
 |                  [UI Names](https://github.com/thm/uinames)                   | Generate random fake names                                  |    No    |  Yes  | Unknown |
 |               [UUID Generator](https://www.uuidtools.com/docs)                | Generate UUIDs                                              |    No    |  Yes  |   No    |
