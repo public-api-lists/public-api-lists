@@ -1062,6 +1062,7 @@
 |       [This Person Does not Exist](https://thispersondoesnotexist.com)        | Generates real-life faces of people who do not exist        |    No    |  Yes  | Unknown |
 |                  [UI Names](https://github.com/thm/uinames)                   | Generate random fake names                                  |    No    |  Yes  | Unknown |
 |               [UUID Generator](https://www.uuidtools.com/docs)                | Generate UUIDs                                              |    No    |  Yes  |   No    |
+|                       [uuidgen](https://uuidgen.net/en/api/)                  | Generate, decode and validate UUIDs of all RFC 9562 versions, as plain text or JSON |    No    |  Yes  |   Yes   |
 |                        [Yes No](https://yesno.wtf/api)                        | Generate yes or no randomly                                 |    No    |  Yes  | Unknown |
 
 **[⬆ Back to Index](#index)**
