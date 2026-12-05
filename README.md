@@ -149,6 +149,7 @@
 |              [SCALA Score](https://score.get-scala.com)                    | Search 250M+ company records across 50+ countries with revenue, employees, and credit scores |    No    |  Yes  | Unknown |
 |                  [Tomba Email finder](https://tomba.io/)                   | Email Finder for B2B sales and email marketing                            | `apiKey` |  Yes  |   Yes   |
 |                  [Trello](https://developers.trello.com/)                  | Boards, lists and cards to help you organize and prioritize your projects | `OAuth`  |  Yes  | Unknown |
+| [Vaneform](https://vaneform.com/docs/api) | Website traffic estimates, domain comparisons and RDAP registry data with 100 free credits/month | `apiKey` | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 
