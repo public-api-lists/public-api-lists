@@ -1064,6 +1064,7 @@
 |               [UUID Generator](https://www.uuidtools.com/docs)                | Generate UUIDs                                              |    No    |  Yes  |   No    |
 |                        [Yes No](https://yesno.wtf/api)                        | Generate yes or no randomly                                 |    No    |  Yes  | Unknown |
 
+| [tempmo](https://tempmo.com/) | Free disposable temporary email inbox and OTP extraction API (REST + MCP) | No | Yes | Yes |
 **[⬆ Back to Index](#index)**
 
 ### Text Analysis
