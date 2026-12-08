@@ -1016,6 +1016,7 @@
 |                                  API                                  | Description                                                                                 |      Auth       | HTTPS |  CORS   |
 | :-------------------------------------------------------------------: | ------------------------------------------------------------------------------------------- | :-------------: | :---: | :-----: |
 |                 [balldontlie](https://balldontlie.io)                 | Ballldontlie provides access to stats data from the NBA                                     |       No        |  Yes  |   Yes   |
+| [Bzzoiro Sports Data](https://sports.bzzoiro.com/docs/) | Football fixtures, live scores, lineups, xG shot maps, player stats, standings and odds for 110+ competitions | `apiKey` | Yes | Yes |
 |        [Cartola FC](https://github.com/wgenial/cartrolandofc)         | The Cartola FC API serves to check the partial points of your team                          |       No        |  Yes  | Unknown |
 |                [City Bikes](http://api.citybik.es/v2/)                | City Bikes around the world                                                                 |       No        |  No   | Unknown |
 |                 [CricData](https://cricketdata.org/)                  | Ultimate Cricket data API - Score, Scorecard, Players data, Fantasy API                     |    `apiKey`     |  Yes  | Unknown |
