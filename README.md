@@ -466,6 +466,7 @@
 |                                            API                                            | Description                           |   Auth   | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------------------: | ------------------------------------- | :------: | :---: | :-----: |
 |                  [Eventbrite](https://www.eventbrite.com/developer/v3/)                   | Find events                           | `OAuth`  |  Yes  | Unknown |
+|                  [GTM Hackathons](https://gtmhackathons.com/docs)                       | Live directory of verified AI agent, sales, and GTM engineering hackathons |   No    |  Yes  | Unknown |
 |                        [SeatGeek](https://platform.seatgeek.com/)                         | Search events, venues and performers  | `apiKey` |  Yes  | Unknown |
 |                      [Songkick](https://www.songkick.com/developer)                       | Upcoming Concerts API                 | `apiKey` |  Yes  | Unknown |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` |  Yes  | Unknown |
