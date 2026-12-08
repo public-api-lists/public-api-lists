@@ -751,6 +751,7 @@
 |                        [Reed](https://www.reed.co.uk/developers)                         | Job board aggregator                                                            | `apiKey` |  Yes  | Unknown |
 |                [Search.gov Jobs](https://search.gov/developer/jobs.html)                 | Tap into a list of current jobs openings with the United States government      |    No    |  Yes  | Unknown |
 |                  [The Muse](https://www.themuse.com/developers/api/v2)                   | Job board and company profiles                                                  | `apiKey` |  Yes  | Unknown |
+|                         [Tivrin](https://tivrin.com/openapi.json)                         | Job listings, visa sponsorship filters, and employer-stated salary benchmarks across 21+ markets |    No    |  Yes  |   Yes   |
 |                         [Upwork](https://developers.upwork.com/)                         | Freelance job board and management system                                       | `OAuth`  |  Yes  | Unknown |
 |                        [USAJOBS](https://developer.usajobs.gov/)                         | US government job board                                                         | `apiKey` |  Yes  | Unknown |
 |                       [Worklittle](https://docs.worklittle.com)                       | Job search, over 4 million jobs                                                 | `apiKey` |  Yes  |   Yes   |
