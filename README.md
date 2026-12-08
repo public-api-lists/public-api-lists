@@ -660,6 +660,7 @@
 |                           [US Zip Codes](https://www.metadapi.com/API-Products/Zip-Code-API)                           | Complete data for US Zip Codes, distance, radius and statistics                                                    |    `apiKey`    |  Yes  | Unknown |
 |                           [US ZipCode](https://smartystreets.com/docs/cloud/us-zipcode-api)                            | Validate and append data for any US ZipCode                                                                        |    `apiKey`    |  Yes  |   Yes   |
 |                                            [ViaCep](https://viacep.com.br)                                             | Brazil RESTful zip codes API                                                                                       |       No       |  Yes  | Unknown |
+| [What Is My IP by RahaKit](https://rahakit.com/what-is-my-ip/) | Free IP geolocation API: public IPv4/IPv6, country, city, coordinates, timezone, ASN and ISP for the caller | No | Yes | Yes |
 |                                      [Zip-Codes](https://www.zip-codes.com/api/)                                       | US and Canadian address validation, ZIP/postal lookup, radius, demographics, boundaries                            |    `apiKey`    |  Yes  |   Yes   |
 
 |                                        [ZipCodeAPI](https://www.zipcodeapi.com)                                        | US zip code distance, radius and location API                                                                      |    `apiKey`    |  Yes  | Unknown |
