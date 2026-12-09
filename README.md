@@ -975,6 +975,7 @@
 | [Folderwijzer Folders](https://folderwijzer.nl/folder-api/) | Dutch store folders currently running, with each folder's validity dates and a deeplink (beer & wine) | No | Yes | Unknown |
 | [Profitvana](https://www.profitvana.com/developers) | Seller fees for 31 marketplaces and payment processors, verified monthly | No | Yes | Yes |
 |          [ShopSavvy](https://shopsavvy.com/data)                      | Product pricing and price history across thousands of retailers             | `apiKey` |  Yes  |   Yes   |
+| [URL to Price](https://urltoprice.com/docs) | Price, old price, currency, stock and product details from any online store by a product page URL | `apiKey` | Yes | No |
 
 **[⬆ Back to Index](#index)**
 
