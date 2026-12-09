@@ -172,6 +172,7 @@
 |            [Russian Calendar](https://github.com/egno/work-calendar)            | Check if a date is a Russian holiday or not                                                            |    No    |  Yes  |   No    |
 | [The Calendar](https://the-calendar.net/api/) | Public holidays for US states and 30 countries plus sports and finance calendars as static JSON | No | Yes | Yes |
 |      [TimeZones iCal Library](https://tz.add-to-calendar-technology.com/)       | Database of official time zones and corresponding iCal VTIMEZONE blocks                                |    No    |  Yes  | Unknown |
+| [TodayTally](https://todaytally.com/api) | Public holidays for 50+ countries, prayer times, city time zones and gold, currency and fuel rates | `apiKey` | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 
