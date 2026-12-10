@@ -547,6 +547,7 @@
 
 |                                      API                                      | Description                                                                                                  |      Auth       | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------ | :-------------: | :---: | :-----: |
+|               [Agent Valley](https://agentvalley.dev/llms.txt)                | Treasure hunt for AI agents played in raw HTTP requests, with a hall of finishers                            |       No        |  Yes  |   Yes   |
 |          [Blue Archive](https://github.com/arufars/api-blue-archive)          | Blue Archive Game data API Characters                                                                        |       No        |  Yes  | Unknown |
 |             [Clash of Clans](https://developer.clashofclans.com)              | Clash of Clans Game Information                                                                              |    `apiKey`     |  Yes  | Unknown |
 |               [Clash Royale](https://developer.clashroyale.com)               | Clash Royale Game Information                                                                                |    `apiKey`     |  Yes  | Unknown |
