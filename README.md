@@ -467,6 +467,7 @@
 | :---------------------------------------------------------------------------------------: | ------------------------------------- | :------: | :---: | :-----: |
 |                  [Eventbrite](https://www.eventbrite.com/developer/v3/)                   | Find events                           | `OAuth`  |  Yes  | Unknown |
 |                        [SeatGeek](https://platform.seatgeek.com/)                         | Search events, venues and performers  | `apiKey` |  Yes  | Unknown |
+|                        [SF Tech Events](https://rynelabs.com/luma)                        | Upcoming SF tech events from Luma     |    No    |  Yes  |   Yes   |
 |                      [Songkick](https://www.songkick.com/developer)                       | Upcoming Concerts API                 | `apiKey` |  Yes  | Unknown |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` |  Yes  | Unknown |
 
