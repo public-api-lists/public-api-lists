@@ -915,7 +915,7 @@
 | [PixelVault](https://pixelvault.dev/docs) | Agent-first image hosting with instant CDN URLs | `apiKey` | Yes | No |
 |    [ScreenShotLayer](https://screenshotlayer.com)     | URL 2 Image                                                |    No    |  Yes  | Unknown |
 |      [Unsplash](https://unsplash.com/developers)      | Photography                                                | `OAuth`  |  Yes  | Unknown |
-| [VisaPhotos](https://visaphotos.fly.dev/api-docs/) | Visa & passport photo specifications for 112 countries: sizes, DPI, head-height percentages, background colors. Free JSON API with compliance checking | `No` | Yes | Yes |
+| [VisaPhotos](https://visaphotos.fly.dev/api-docs/) | Visa & passport photo specifications for 112 countries: sizes, DPI, head-height percentages, background colors. Free JSON API with compliance checking | No | Yes | Yes |
 |      [Wallhaven](https://wallhaven.cc/help/api)       | Wallpapers                                                 | `apiKey` |  Yes  | Unknown |
 
 **[⬆ Back to Index](#index)**
