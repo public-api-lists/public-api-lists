@@ -10,7 +10,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 
 TABLE_ENTRY_RE = re.compile(
     r'^\|\s*\[([^\]]+)\]\(([^)]+)\)\s*\|'
@@ -28,25 +28,26 @@ HEADERS = {
 }
 
 
+def _status(url, method):
+    try:
+        req = Request(url, headers=HEADERS, method=method)
+        with urlopen(req, timeout=15) as response:
+            return response.getcode()
+    except HTTPError as e:
+        e.close()
+        return e.code
+    except Exception:
+        return 0
+
+
 def check_url(entry):
     """Check a single URL. Returns the entry with a status field."""
     url = entry["url"]
-    try:
-        req = Request(url, headers=HEADERS, method='HEAD')
-        response = urlopen(req, timeout=15)
-        status = response.getcode()
-    except HTTPError as e:
-        status = e.code
-    except (URLError, OSError, Exception):
-        # Try GET as fallback (some servers reject HEAD)
-        try:
-            req = Request(url, headers=HEADERS)
-            response = urlopen(req, timeout=15)
-            status = response.getcode()
-        except HTTPError as e:
-            status = e.code
-        except Exception:
-            status = 0
+    status = _status(url, "HEAD")
+    # A server may serve the page but refuse HEAD. Keep the existing
+    # fallback for connection failures and report the actual GET result.
+    if status in (0, 405):
+        status = _status(url, "GET")
 
     entry["status"] = status
     return entry
