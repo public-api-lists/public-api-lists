@@ -594,6 +594,7 @@
 |         [Traveller Map](https://travellermap.com/doc/api)                     | [Traveller TTRPG](https://www.mongoosepublishing.com/collections/traveller-rpgs) map world, sub sector and sector information in json, PDF and other formats|       No        |  Yes  |   No    |
 |              [Wargaming.net](https://developers.wargaming.net/)               | Wargaming.net info and stats                                                                                 |    `apiKey`     |  Yes  |   No    |
 |                      [xkcd](https://xkcd.com/json.html)                       | Retrieve xkcd comics as JSON                                                                                 |       No        |  Yes  |   No    |
+|        [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api)         | Active and expired Zenless Zone Zero redemption codes with rewards and dates                                 |       No        |  Yes  |   Yes   |
 
 **[⬆ Back to Index](#index)**
 
