@@ -864,7 +864,7 @@
 
 |                                      API                                      | Description                       |   Auth   | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------: | --------------------------------- | :------: | :---: | :-----: |
-| [Drug Patent Cliffs](https://cliffs.ghostreports.com/api) | US drug patent and exclusivity expiry dates, Paragraph IV filings and cliff dates from FDA files | No | Yes | Yes |
+| [Drug Patent Cliffs](https://cliffs.ghostreports.com/api?utm_source=public-api-lists) | US drug patent and exclusivity expiry dates, Paragraph IV filings and cliff dates from FDA files | No | Yes | Yes |
 |                      [EPO](https://developers.epo.org/)                       | European patent search system api | `OAuth`  |  Yes  | Unknown |
 | [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) | Taiwan patent search system api   | `apiKey` |  Yes  | Unknown |
 | [USPTO](https://www.uspto.gov/learning-and-resources/open-data-and-mobility)  | USA patent api services           |    No    |  Yes  | Unknown |
