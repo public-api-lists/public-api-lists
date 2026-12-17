@@ -912,7 +912,7 @@
 |           [Pexafy](https://docs.pexafy.com)           | Semantic image search across 9+ free stock photo sources with a unified JSON schema | `apiKey` |  Yes  |   Yes   |
 |         [Pexels](https://www.pexels.com/api/)         | Free Stock Photos and Videos                               | `apiKey` |  Yes  |   Yes   |
 | [Pixabay](https://pixabay.com/sk/service/about/api/)  | Photography                                                | `apiKey` |  Yes  | Unknown |
-| [PixelVault](https://pixelvault.dev/docs) | Agent-first image hosting with instant CDN URLs | `apiKey` | Yes | No |
+| [PixelVault](https://pixelvault.dev/image-hosting-api/) | Agent-first image hosting with instant CDN URLs | `apiKey` | Yes | No |
 |    [ScreenShotLayer](https://screenshotlayer.com)     | URL 2 Image                                                |    No    |  Yes  | Unknown |
 |      [Unsplash](https://unsplash.com/developers)      | Photography                                                | `OAuth`  |  Yes  | Unknown |
 |      [Wallhaven](https://wallhaven.cc/help/api)       | Wallpapers                                                 | `apiKey` |  Yes  | Unknown |
