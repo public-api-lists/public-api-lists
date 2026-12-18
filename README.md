@@ -1008,6 +1008,7 @@
 |                  [TwitterApi](http://twitterapi.io/)                   | Mass Twitter data read API                                                                        | `apiKey` |  Yes  |   No    |
 |                     [vk](https://vk.com/dev/sites)                     | Read and write vk data                                                                            | `OAuth`  |  Yes  | Unknown |
 |       [Xquik](https://docs.xquik.com/api-reference/overview)           | X/Twitter data for tweets, profiles, search, and trends                                           | `apiKey` |  Yes  | Unknown |
+| [Zumpo](https://docs.zumpo.io) | Schedule social posts, read inbox replies, and check delivery status across platforms | `apiKey` | Yes | No |
 
 **[⬆ Back to Index](#index)**
 
