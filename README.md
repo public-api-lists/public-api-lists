@@ -207,6 +207,7 @@
 | [Bitcoin Halving](https://why21million.com/halving-api/) | Halving era, block reward, and schedule arithmetic for any Bitcoin block height | No | Yes | Yes |
 |                 [Bithumb](https://apidocs.bithumb.com/)                  | Cryptocurrency Trading Platform                                                                                                    | `apiKey` |  Yes  | Unknown |
 |             [Bitmex](https://www.bitmex.com/app/apiOverview)             | Real-Time Cryptocurrency derivatives trading platform based in Hong Kong                                                           | `apiKey` |  Yes  | Unknown |
+| [Bitpont](https://www.bitpont.com/developers/markets/) | GMX markets, Hyperliquid order books and lending rates with observation times | No | Yes | Yes |
 |                     [Bitquery](https://bitquery.io/)                     | Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool | `apiKey` |  Yes  | Unknown |
 |                 [Block](https://www.block.io/docs/basic)                 | Bitcoin Payment, Wallet & Transaction Data                                                                                         | `apiKey` |  Yes  | Unknown |
 |          [Block Lottos](https://blocklottos.com/openapi.json)            | On-chain lottery, draw history, jackpot and advertising endpoints                                                                   |    No    |  Yes  |   Yes   |
