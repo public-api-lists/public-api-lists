@@ -466,6 +466,7 @@
 |                                            API                                            | Description                           |   Auth   | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------------------: | ------------------------------------- | :------: | :---: | :-----: |
 |                  [Eventbrite](https://www.eventbrite.com/developer/v3/)                   | Find events                           | `OAuth`  |  Yes  | Unknown |
+| [NY Latin Dance Directory](https://dance-directory.com/scene-report) | NYC and Long Island salsa and bachata events, venues and scene data under CC BY 4.0 | No | Yes | Yes |
 |                        [SeatGeek](https://platform.seatgeek.com/)                         | Search events, venues and performers  | `apiKey` |  Yes  | Unknown |
 |                      [Songkick](https://www.songkick.com/developer)                       | Upcoming Concerts API                 | `apiKey` |  Yes  | Unknown |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` |  Yes  | Unknown |
