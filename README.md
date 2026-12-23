@@ -316,6 +316,7 @@
 |                            [Faceplusplus](https://www.faceplusplus.com/)                            | A tool to detect face                                                                               |     `OAuth`     |  Yes  | Unknown |
 |                     [Fair Draw](https://bettip.co.za/fair-draw/api/)                      | Verifiable random draws bound to the drand public randomness beacon                                |    No    |  Yes  |   Yes   |
 |                          [FontDownloader](https://fontdownloader.org/#API)                          | A hassle free API for managing web fonts provided by Google Fonts                                   |       No        |  Yes  |   Yes   |
+| [FrankQR](https://frankqr.com/api/) | Static QR codes as PNG, SVG, EPS or PDF, with a check for links that may expire | No | Yes | Yes |
 |                                [Genderize.io](https://genderize.io)                                 | Estimates a gender from a first name                                                                |       No        |  Yes  |   Yes   |
 |                             [GitHub](https://developer.github.com/v3/)                              | Make use of GitHub repositories, code and user info programmatically                                |     `OAuth`     |  Yes  |   Yes   |
 |                              [Gitlab](https://docs.gitlab.com/ee/api/)                              | Automate GitLab interaction programmatically                                                        |     `OAuth`     |  Yes  | Unknown |
