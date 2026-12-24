@@ -925,6 +925,7 @@
 | :----------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------- | :------: | :---: | :-----: |
 |                   [arcsecond.io](https://api.arcsecond.io/)                    | Multiple astronomy data sources                                                                         |    No    |  Yes  | Unknown |
 |                    [CORE](https://core.ac.uk/services#api)                     | Access the world's Open Access research papers                                                          | `apiKey` |  Yes  | Unknown |
+|     [Fiber Tether Calculators](https://www.fiberopticlinks.com/tools/#api)     | Optical loss, cable pull, battery range and other math for robot fiber tethers                          |    No    |  Yes  |   Yes   |
 |                        [GBIF](http://api.gbif.org/v1/)                         | Global Biodiversity Information Facility                                                                |    No    |  Yes  |   Yes   |
 |         [iDigBio](https://github.com/idigbio/idigbio-search-api/wiki)          | Access millions of museum specimens from organizations around the world                                 |    No    |  Yes  | Unknown |
 |                [ITIS](https://www.itis.gov/ws_description.html)                | Integrated Taxonomic Information System                                                                 |    No    |  Yes  | Unknown |
