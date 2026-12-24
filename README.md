@@ -107,6 +107,7 @@
 |      [Metropolitan Museum of Art](https://metmuseum.github.io/)      | Art                                                                           |    No    |  Yes  | Unknown |
 |       [Noun Project](http://api.thenounproject.com/index.html)       | Icons                                                                         | `OAuth`  |  No   | Unknown |
 |           [Rijksmuseum](https://www.rijksmuseum.nl/en/api)           | Art                                                                           | `apiKey` |  Yes  | Unknown |
+|        [Sketch Card Archive](https://sketch.cards/developers)        | Hand-drawn Topps Star Wars sketch card scans, artists and set checklists      |    No    |  Yes  |   Yes   |
 |                    [svg.new](https://svg.new)                    | AI-powered image to SVG vectorization                                         | `apiKey` |  Yes  |   Yes   |
 
 **[⬆ Back to Index](#index)**
