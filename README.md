@@ -771,6 +771,7 @@
 |                  [Kiprio AI Content Detector](https://kiprio.com/ai-detect-api)                   | Detect AI-generated text with per-sentence confidence scoring         | `apiKey` |  Yes  |   Yes   |
 |                         [Replicate](https://replicate.com/docs/reference/http)    | Run and deploy machine learning models in the cloud     | `apiKey` |  Yes  |   Yes   |
 |                     [Unplugg](https://unplu.gg/test_api.html)                     | Forecasting API for timeseries data                     | `apiKey` |  Yes  | Unknown |
+| [Veselo AI](https://veselo.ai/en) | Unified OpenAI-compatible API gateway for 209+ LLM, image, video, and audio models plus OAuth 2.1 MCP | `apiKey` | Yes | Yes |
 |                             [Wit.ai](https://wit.ai/)                             | Natural Language Processing                             | `OAuth`  |  Yes  | Unknown |
 
 **[⬆ Back to Index](#index)**
