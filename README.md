@@ -825,6 +825,7 @@
 |                                     API                                     | Description                                                                                        |   Auth   | HTTPS |  CORS   |
 | :-------------------------------------------------------------------------: | -------------------------------------------------------------------------------------------------- | :------: | :---: | :-----: |
 |                [Archive.org](https://archive.readme.io/docs)                | The Internet Archive                                                                               |    No    |  Yes  | Unknown |
+| [BareboatCost Open Index](https://bareboatcost.com/data/bareboat-cost-index-2026.json) | 2026 bareboat charter statutory taxes, marine park permits and marina tariffs across 10 sailing grounds, CC BY 4.0 | No | Yes | Yes |
 |                     [BetTip](https://bettip.co.za/api/)                     | Lottery draw results for UK49s, Gosloto and South African National Lottery          |    No    |  Yes  |   Yes   |
 |                    [Callook.info](https://callook.info)                     | United States ham radio callsigns                                                                  |    No    |  Yes  | Unknown |
 |                         [CARTO](https://carto.com/)                         | Location Information Prediction                                                                    | `apiKey` |  Yes  | Unknown |
