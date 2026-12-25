@@ -540,6 +540,7 @@
 | [FraudLabs Pro](https://www.fraudlabspro.com/developer/api/screen-order) | Screen order information using AI to detect frauds                                                                                                                 | `apiKey` |  Yes  | Unknown |
 |                [IPASIS](https://ipasis.com/docs)                 | Real-time bot detection and fraud prevention API combining IP reputation, proxy/VPN detection, and email validation in a single call                              | `apiKey` |  Yes  |   Yes   |
 |                [Jumio](https://www.jumio.com/developer/)                 | Provides identity verification, KYC (Know Your Customer), and AML (Anti-Money Laundering) solutions, including document verification and biometric authentication | `apiKey` |  Yes  | Unknown |
+| [VPNDetection](https://docs.vpndetection.io/api?utm_source=public-api-lists&utm_medium=referral&utm_campaign=listing) | Check whether an IP address is a VPN, Tor or a privacy relay, with its country and ASN | `apiKey` | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 
@@ -625,6 +626,7 @@
 |                                   [Google Maps](https://developers.google.com/maps/)                                   | Create/customize digital maps based on Google Maps data                                                            |    `apiKey`    |  Yes  | Unknown |
 |                              [HelloSalut](https://www.fourtonfish.com/hellosalut/hello/)                               | Get hello translation following user language                                                                      |       No       |  Yes  | Unknown |
 |                                        [HERE Maps](https://developer.here.com)                                         | Create/customize digital maps based on HERE Maps data                                                              |    `apiKey`    |  Yes  | Unknown |
+| [InternetData](https://docs.internetdata.io/api?utm_source=public-api-lists&utm_medium=referral&utm_campaign=listing) | Country, timezone and network of an IP address, with ASN and domain lookups | `apiKey` | Yes | Yes |
 |                                        [IP (LabStack)](http://labstack.com/ip)                                         | Lookup country, region, city, time-zone, currency and language of an IP                                            |    `apiKey`    |  Yes  |   Yes   |
 |                                        [IP 2 Country](https://ip2country.info)                                         | Map an IP to a country                                                                                             |       No       |  Yes  | Unknown |
 |                                        [IP Address Details](https://ipinfo.io/)                                        | Find geolocation with ip address                                                                                   |       No       |  Yes  | Unknown |
