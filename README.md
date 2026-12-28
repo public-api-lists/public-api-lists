@@ -601,6 +601,7 @@
 
 |                                                          API                                                           | Description                                                                                                        |      Auth      | HTTPS |  CORS   |
 | :--------------------------------------------------------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------------------------ | :------------: | :---: | :-----: |
+| [adatka](https://adatka.hu/en/api-documentation/) | Hungarian address autocomplete, validation and geocoding | `apiKey` | Yes | Yes |
 |              [administrative-divisons-db](https://github.com/kamikazechaser/administrative-divisions-db)               | Get all administrative divisions of a country                                                                      |       No       |  Yes  |   Yes   |
 |                                  [adresse.data.gouv.fr](https://adresse.data.gouv.fr)                                  | Address database of France, geocoding and reverse                                                                  |       No       |  Yes  | Unknown |
 |                          [Airtel IP](https://aether.epias.ltd/ip2country/1.1.1.1/?full=true)                           | IP Geolocation API. Collecting data from multiple sources                                                          |       No       |  Yes  | Unknown |
