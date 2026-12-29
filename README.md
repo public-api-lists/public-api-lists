@@ -865,6 +865,7 @@
 |                                      API                                      | Description                       |   Auth   | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------: | --------------------------------- | :------: | :---: | :-----: |
 |                      [EPO](https://developers.epo.org/)                       | European patent search system api | `OAuth`  |  Yes  | Unknown |
+| [NameCheck](https://getnamecheck.xyz/api/) | US trademark (USPTO) search and YouTube handle check for brand-name screening | No | Yes | No |
 | [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00) | Taiwan patent search system api   | `apiKey` |  Yes  | Unknown |
 | [USPTO](https://www.uspto.gov/learning-and-resources/open-data-and-mobility)  | USA patent api services           |    No    |  Yes  | Unknown |
 
