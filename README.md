@@ -706,6 +706,7 @@
 |                    [Open Government, USA](https://www.data.gov/)                    | United States Government Open Data                                                        |    No    |  Yes  | Unknown |
 |          [OpenMercantil](https://openmercantil.es/api/documentacion)                  | Spanish company public data and BORME event timelines                                     |    No    |  Yes  |   Yes   |
 |                      [PermisAPI](https://permisapi.fr)                               | 311k French building permits (Sitadel) with geocoding, webhooks, Python SDK               | `apiKey` |  Yes  |   Yes   |
+| [Piratage](https://www.piratage.fr/en/data) | Sourced register of data breaches and cyberattacks affecting French government bodies, public hospitals and universities | No | Yes | Yes |
 |                      [PolitiData](https://politidata.ca)                            | Canadian political financing, lobbying registrations and communications                    | `apiKey` |  Yes  | Unknown |
 |                     [ProcureData](https://procuredata.ca)                           | Canadian federal procurement contracts, tenders and awards                                 | `apiKey` |  Yes  | Unknown |
 |             [Represent by Open North](https://represent.opennorth.ca/)              | Find Canadian Government Representatives                                                  |    No    |  Yes  | Unknown |
