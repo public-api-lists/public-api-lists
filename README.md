@@ -1154,6 +1154,7 @@
 |                                  API                                   | Description                                                                                      |   Auth   | HTTPS |  CORS   |
 | :--------------------------------------------------------------------: | ------------------------------------------------------------------------------------------------ | :------: | :---: | :-----: |
 |                    [Auto.dev](https://auto.dev)                        | VIN decode, vehicle listings, payments, recalls, specs via REST API, CLI, SDK, or MCP            | `apiKey` |  Yes  | Unknown |
+| [BMWAIR](https://airbmw.ru/api) | BMW, MINI, Rolls-Royce, and BMW Motorrad VIN decoder and factory S-code lookup | No | Yes | Yes |
 | [Brazilian Vehicles and Prices](https://deividfortuna.github.io/fipe/) | Vehicles information from Fundação Instituto de Pesquisas Econômicas - Fipe                      |    No    |  Yes  | Unknown |
 |                    [CarAPI](https://carapi.dev/)                       | Vehicle specs, VIN decoder, and market data for 21+ million vehicles                             | `apiKey` |  Yes  |   No    |
 |      [CarsXE API](https://api.carsxe.com/?ref=public-apis-github)      | Vehicle data and vin decoder, specs, plates, market value, ownership cost and images             | `apiKey` |  Yes  | Unknown |
