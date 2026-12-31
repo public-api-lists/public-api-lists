@@ -362,6 +362,7 @@
 | [QR Code Crafter](https://qrcodecrafter.com/qr-code-api) | Generate static QR code assets in SVG, PNG, JPG, WebP, PDF, or EPS | No | Yes | Yes |
 |                                  [QR Tag](http://qrtag.net/api/)                                   | Create an easy to read QR code and URL shortener                                                    |       No        |  Yes  |   Yes   |
 |                                [QuickChart](https://quickchart.io/)                                 | Generate chart and graph images                                                                     |       No        |  Yes  |   Yes   |
+| [Rendermoth](https://rendermoth.com/docs) | Website screenshots as PNG, JPEG or PDF with cookie banners and ads blocked; free tier | `apiKey` | Yes | No |
 |                                    [ReqRes](https://reqres.in/)                                     | A hosted REST-API ready to respond to your AJAX requests                                            |       No        |  Yes  | Unknown |
 |                              [ScraperApi](https://www.scraperapi.com)                               | Easily build scalable web scrapers                                                                  |    `apiKey`     |  Yes  | Unknown |
 |                             [ScreenshotAPI](https://screenshotapi.to/docs)                           | Website screenshots, PDFs, HTML rendering, caching, and webhooks                                    |    `apiKey`     |  Yes  |   Yes   |
