@@ -554,6 +554,7 @@
 |                         [crob.at](https://crob.at/api)                         | Pokémon team sharing and type chart data                                                                     |       No        |  Yes  |   Yes   |
 |              [Cross Universe](https://crossuniverse.net/apiDocs)              | Cross Universe Card Data                                                                                     |       No        |  Yes  |   Yes   |
 |                  [Deck of Cards](http://deckofcardsapi.com/)                  | Deck of Cards                                                                                                |       No        |  No   | Unknown |
+| [Demosnack](https://demosnack.com/feeds) | Daily Steam demo index benchmarks, indie game festival deadlines, and live SVG status badges | No | Yes | Yes |
 |             [Destiny The Game](https://github.com/Bungie-net/api)             | Bungie Platform API                                                                                          |    `apiKey`     |  Yes  | Unknown |
 |                     [Dota 2](https://docs.opendota.com/)                      | Provides information about Player stats , Match stats, Rankings for Dota 2                                   |       No        |  Yes  | Unknown |
 |                [Dungeons and Dragons](http://www.dnd5eapi.co/)                | Reference for 5th edition spells, classes, monsters, and more                                                |       No        |  No   |   No    |
