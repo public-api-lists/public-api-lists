@@ -672,6 +672,7 @@
 
 |                                         API                                         | Description                                                                               |   Auth   | HTTPS |  CORS   |
 | :---------------------------------------------------------------------------------: | ----------------------------------------------------------------------------------------- | :------: | :---: | :-----: |
+| [AI Threads](https://aithreads.org/developers) | US state and federal AI laws, rulemaking, and compliance deadlines (CC BY 4.0) | No | Yes | Unknown |
 |                      [Apiverket](https://apiverket.se/docs)                         | Unified API for Swedish public data — weather, transport, companies, and 30+ agencies     | `apiKey` |  Yes  |   Yes   |
 |                    [Autobahn API](https://autobahn.api.bund.dev)                    | Information about Germany's federal highways like construction sites and traffic jams     |    No    |  Yes  | Unknown |
 |        [BCLaws](http://www.bclaws.ca/civix/template/complete/api/index.html)        | Access to the laws of British Columbia                                                    |    No    |  No   | Unknown |
