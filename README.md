@@ -108,6 +108,7 @@
 |       [Noun Project](http://api.thenounproject.com/index.html)       | Icons                                                                         | `OAuth`  |  No   | Unknown |
 |           [Rijksmuseum](https://www.rijksmuseum.nl/en/api)           | Art                                                                           | `apiKey` |  Yes  | Unknown |
 |                    [svg.new](https://svg.new)                    | AI-powered image to SVG vectorization                                         | `apiKey` |  Yes  |   Yes   |
+| [Wallside](https://thewallside.com/api/daily-wallpaper) | Daily public-domain museum painting JSON and image feed across 460+ museums | No | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 
